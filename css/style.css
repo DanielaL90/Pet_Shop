@@ -93,18 +93,25 @@ nav a {
 }
 
 .bloque-principal {
+    position: relative;
     width: 100%;
-    height: auto;
-    background-image: url('../img/img_principal.png');
-    background-size:cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    height: 320px;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
+.imagen-principal {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .textos-encima {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -179,7 +186,7 @@ nav a {
     text-align: center;
 }
 
-.foto-producto {
+.imagen {
     height: 140px;
     margin-bottom: 25px;
 }
@@ -271,23 +278,24 @@ form input::placeholder {
     color: white;
     padding: 20px;
     display: flex;
+    flex-direction: column;
     align-items: center;
     gap: 15px;
     justify-content: center;
+    text-align: center;
 }
 
 .suscripcion-texto {
     display: flex;
     font-weight: bold;
     font-size: 20px;
-    display: flex;
     gap: 10px;
-    margin-right: 750px;
 }
 
 .suscripcion-formulario {
     display: flex;
     flex-direction: column;
+    align-items: center;
     width: 100%;
     gap: 10px;
 }
@@ -412,7 +420,6 @@ button:hover {
     height: 480px;
     justify-content: flex-end;
     padding-right: 8%;
-    background-position: center;
 }
 
 .textos-encima {
@@ -461,7 +468,12 @@ form {
 .franja-suscripcion {
     flex-direction: row;
     justify-content: space-between;
+    text-align: left;
     padding: 15px 40px;
+}
+
+.suscripcion-texto {
+    margin-right: auto;
 }
     
 .suscripcion-formulario {
@@ -483,5 +495,165 @@ form {
     gap: 25px;
     width: auto;
     align-items: flex-start;
+}
+}
+
+/* Escritorio: a partir de 1024px agrandamos textos, imágenes y formulario */
+@media (min-width: 1024px) {
+
+.banner-arriba {
+    font-size: 13px;
+    padding: 10px 60px;
+}
+
+.selector-banner {
+    font-size: 13px;
+}
+
+.menu-navegacion {
+    padding: 20px 60px;
+}
+
+.logo img {
+    height: 30px;
+}
+
+.negro,
+.blanco {
+    font-size: 34px;
+}
+
+.opciones-menu ul {
+    gap: 40px;
+}
+
+.opciones-menu ul li {
+    font-size: 17px;
+}
+
+.bloque-principal {
+    height: 560px;
+}
+
+.cartel-blanco {
+    font-size: 44px;
+    padding: 14px 28px;
+}
+
+.subtitulo-banner {
+    font-size: 22px;
+}
+
+.boton-comederos {
+    font-size: 16px;
+    padding: 16px 34px;
+}
+
+.titulo-seccion {
+    margin: 70px 0 40px;
+}
+
+.huella-grande {
+    height: 60px;
+}
+
+.titulo-seccion h1 {
+    font-size: 46px;
+}
+
+.titulo-seccion h3 {
+    font-size: 18px;
+}
+
+.fila-productos {
+    gap: 50px;
+    padding: 0 12%;
+    margin-bottom: 80px;
+}
+
+.tarjeta {
+    padding: 40px 20px;
+}
+
+.imagen {
+    height: 240px;
+    margin-bottom: 30px;
+}
+
+.tarjeta h2 {
+    font-size: 21px;
+}
+
+.tarjeta h4 {
+    font-size: 19px;
+}
+
+.formulario {
+    margin-bottom: 90px;
+}
+
+.formulario h2 {
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+form {
+    width: 520px;
+    gap: 16px;
+}
+
+form input {
+    padding: 16px 26px;
+    font-size: 16px;
+}
+
+form input::placeholder {
+    font-size: 15px;
+}
+
+.resetear,
+.enviar {
+    width: 150px;
+    height: 50px;
+    font-size: 16px;
+}
+
+.franja-suscripcion {
+    padding: 25px 60px;
+}
+
+.franja-suscripcion img {
+    height: 60px;
+}
+
+.suscripcion-texto {
+    font-size: 26px;
+}
+
+.suscripcion {
+    width: 340px;
+    font-size: 17px;
+}
+
+.suscripcion-formulario button {
+    width: 130px;
+    font-size: 15px;
+}
+
+footer {
+    padding: 60px 60px 20px;
+}
+
+.linea-dato {
+    font-size: 17px;
+}
+
+.logo-pie {
+    font-size: 36px;
+}
+
+.derechos {
+    font-size: 14px;
+    padding: 14px;
 }
 }
